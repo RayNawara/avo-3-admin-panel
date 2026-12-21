@@ -81,7 +81,7 @@ GEM
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.2)
-    avo (4.5.19)
+    avo (4.5.25)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -123,7 +123,7 @@ GEM
     crass (1.0.10)
     cssbundling-rails (1.4.3)
       railties (>= 6.0.0)
-    csv (3.3.7)
+    csv (3.3.8)
     date (3.6.0)
     debug (1.11.2)
       irb (~> 1.10)
@@ -206,7 +206,7 @@ GEM
     nokogiri (1.19.7-x86_64-linux-gnu)
       racc (~> 1.4)
     orm_adapter (0.5.0)
-    pagy (43.8.9)
+    pagy (43.8.11)
       json
       uri
       yaml
