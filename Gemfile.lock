@@ -81,7 +81,7 @@ GEM
     addressable (2.10.0)
       public_suffix (>= 2.0.2, < 8.0)
     ast (2.4.2)
-    avo (4.5.26)
+    avo (4.5.27)
       actionview (>= 6.1)
       active_link_to
       activerecord (>= 6.1)
@@ -123,7 +123,7 @@ GEM
     crass (1.0.10)
     cssbundling-rails (1.4.3)
       railties (>= 6.0.0)
-    csv (3.3.9)
+    csv (3.4.0)
     date (3.6.0)
     debug (1.13.3)
       irb (~> 1.17)
